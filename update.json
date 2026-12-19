@@ -1,0 +1,7 @@
+{
+  "versionCode": 45,
+  "versionName": "0.27.2",
+  "apkUrl": "https://raw.githubusercontent.com/wenxin5142-commits/ledger-updates/main/releases/ledger-book-0.27.2.apk",
+  "sha256": "f630a22ce09691c9dfa71039fba132f0fc48dc6b62d479105c1105bdb308b9c6",
+  "notes": "更新源迁移：由临时托管域迁至 GitHub，检查更新改走 raw.githubusercontent.com；功能与 0.27.1 完全一致。"
+}
