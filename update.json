@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "0.27.3",
-  "apkUrl": "https://raw.githubusercontent.com/wenxin5142-commits/ledger-updates/main/releases/ledger-book-0.27.3.apk",
-  "sha256": "8d06ccae0b444a1dba58a2e36f53bae1b9baff42c11b22fc1f6aa8f839974966",
-  "notes": "修复账目明细搜索：输入关键词时自动放开所选日期/月份限制，搜索范围改为整本账；支持多个关键词、# 前缀，并可按备注、账户、金额查找。"
+  "versionCode": 47,
+  "versionName": "0.27.4",
+  "apkUrl": "https://raw.githubusercontent.com/wenxin5142-commits/ledger-updates/main/releases/ledger-book-0.27.4.apk",
+  "sha256": "a952dfc7b654fef648b2410133cf318169e2cdaeae2f6109e315cddf5123a93a",
+  "notes": "修复：在 App 内用悬浮快记记账后，主界面再改动账目不再丢失那条记录；删除账目前增加确认；账本读取异常时暂停写入，不再用空数据覆盖；恢复 Android 8/9/10 上的悬浮快记和 Android 8.x 上的检查更新；悬浮快记开关状态更准确。"
 }
